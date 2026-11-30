@@ -4,7 +4,7 @@ Market data API and MCP server for AI agents.
 
 ## What it is
 
-AlphaMomentum gives your app or agent structured US equity and macro data through **72 tools**. Call them over HTTP with an `X-API-KEY`, or wire an AI client to the hosted MCP server.
+AlphaMomentum gives your app or agent structured US equity and macro data through **70+ tools**. Call them over HTTP with an `X-API-KEY`, or wire an AI client to the hosted MCP server.
 
 Coverage includes company fundamentals and financial statements, prices and metrics, SEC filings, earnings, insider and beneficial ownership, 13F institutional holdings, US macro and economic calendar data, GPU rental prices, BIS and FRED statistics, options desk tools, and stock screening — built for AI agents, MCP clients, quant research, and fintech data layers.
 
@@ -180,7 +180,7 @@ openclaw mcp add alphamomentum --url "https://mcp.alphamomentum.ai/mcp?apiKey=YO
 
 ## Tools
 
-Dataset groups from the [docs introduction](https://alphamomentum.ai/apis/docs) (72 public tools):
+Dataset groups from the [docs introduction](https://alphamomentum.ai/apis/docs) (70+ public tools):
 
 | Dataset group | Tools |
 | --- | ---: |
@@ -201,7 +201,7 @@ Dataset groups from the [docs introduction](https://alphamomentum.ai/apis/docs) 
 | Options Desk | 11 |
 | Stock Screener | 2 |
 | About | 2 |
-| **Total** | **72** |
+| **Total** | **70+** |
 
 ## Example prompts
 
